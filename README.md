@@ -9,7 +9,7 @@
 [![FiveM](https://img.shields.io/badge/FiveM-cerulean-orange?style=for-the-badge)](https://fivem.net/)
 [![Lua](https://img.shields.io/badge/Lua-5.4-blue?style=for-the-badge&logo=lua)](https://www.lua.org/)
 [![ox_lib](https://img.shields.io/badge/ox__lib-required-2ECC71?style=for-the-badge)](https://overextended.dev/)
-[![Version](https://img.shields.io/badge/version-1.0.1-informational?style=for-the-badge)](#changelog)
+[![Version](https://img.shields.io/badge/version-1.0.2-informational?style=for-the-badge)](#changelog)
 [![Locale](https://img.shields.io/badge/locale-EN%20%7C%20HR%20%7C%20DE%20%7C%20FR%20%7C%20ES-purple?style=for-the-badge)](#localization)
 [![License](https://img.shields.io/badge/license-Proprietary-red?style=for-the-badge)](#license--support)
 [![Escrow](https://img.shields.io/badge/Cfx.re-Asset%20Escrow-black?style=for-the-badge)](#escrow--editable-files)
@@ -41,6 +41,19 @@
 ---
 
 ## Changelog
+
+## 1.0.2 — 2026-12-12
+**New**
+- New court laptop look: image frame "Judicial Laptop" (gold edge, keyboard, trackpad). The screen sits exactly inside the frame at any resolution (720p to 4K)
+- The **Size** slider now goes further: the laptop can fill the screen from top to bottom (before it stopped at about 127 %)
+- Maximized view keeps a thin gold edge around the screen
+- **Update notifications:** at server start the console checks `version.json` on GitHub once and prints "Update available" with a link to the changelog. Nothing about your server is sent. Turn it off with `set nevera_court_versioncheck 0` in `server.cfg`
+- `fxmanifest.lua` now has `version_url` and a full description
+
+**Docs**
+- NEVERA Documents requirements corrected: works with `ox_inventory` or `qb-inventory` and `ox_target` or `qb-target` (ESX needs `ox_inventory`)
+
+**How to update from 1.0.1:** replace the resource files (keep your `config.lua`, `config_fines.lua` and `locales`). No SQL changes. Restart the resource, then close and reopen F5. If you still see the old frame, reconnect once (the game keeps NUI files cached).
 
 ## 1.0.1 — 2026-12-02
 - Printer companion renamed: nevera_printeri → NEVERA Documents (nevera_documents)
@@ -129,7 +142,7 @@ Designed for **Tebex / Cfx.re Asset Escrow**: buyers edit configs, locales, brid
 
 | | |
 |---|---|
-| **Version** | `1.0.1` (`fxmanifest.lua`) |
+| **Version** | `1.0.2` (`fxmanifest.lua`) |
 | **Frameworks** | **ESX** · QBCore · Qbox · Standalone (`Config.Framework = 'auto'`) |
 | **Inventory** | ox · qs · qb · ps · codem · tgiann · origen · ak47 (`auto`) |
 | **Phone** | LB · Quasar · YSeries · 17mov · GKS · NPWD · qb-phone (`auto`) |
@@ -300,7 +313,7 @@ Want tiles of **your own** map (custom MLOs / map edits)? [McLovinIt101/GTAV-Map
 | [ox_inventory](https://github.com/overextended/ox_inventory) **or** [qb-inventory](https://github.com/qbcore-framework/qb-inventory) | **Yes** for print / archive `document_a4` (`Config.Inventory.provider = 'auto'`; force `'qb-inventory'` on mixed servers) |
 | [ox_target](https://github.com/overextended/ox_target) **or** [qb-target](https://github.com/qbcore-framework/qb-target) | Recommended (courthouse / archive / projector eye). F5 panel works without either. `Config.Target.provider = 'auto'` |
 | [generic_texture_renderer_gfx](https://forum.cfx.re/t/release-generic-dui-2d-3d-renderer/131208) | Only for the wall screen. Free tool by **thers**. **Not included** in this product. Without it the projector stays blank; the rest of the court still works. |
-| [NEVERA Documents](https://nevera-hard-rp.com/Nevera-Docs/#/docs/sudstvo/printeri) | **Optional, sold separately** (needs `ox_inventory` + `ox_target`) — physical printers. Court already views filled forms on Use. |
+| [NEVERA Documents](https://nevera-hard-rp.com/Nevera-Docs/#/docs/sudstvo/printeri) | **Optional, sold separately** (works with `ox_inventory` or `qb-inventory` and `ox_target` or `qb-target`; on ESX it needs `ox_inventory`) — physical printers. Court already views filled forms on Use. |
 | MDT (ps-mdt / tk_mdt / Advanced) | Optional — `Install/MDT.md` |
 | Phone / prison | Optional |
 | Dispatch (ps-dispatch / cd_dispatch / qs-dispatch) | Optional — escalates the Judicial Police command alarm (`Config.JudicialPolice.notify.dispatch`) |
@@ -1147,7 +1160,7 @@ Purchase grants a license for **your** FiveM server(s) under Tebex / Cfx.re Asse
 
 <div align="center">
 
-**Nevera Court** `v1.0.1` · Built for serious DOJ roleplay
+**Nevera Court** `v1.0.2` · Built for serious DOJ roleplay
 
 [Discord](https://discord.gg/MUw2uR5MZ6) · [Tebex](https://nevera-rp.tebex.io/) · [Docs](https://nevera-hard-rp.com/Nevera-Docs/#/docs/sudstvo/overview)
 

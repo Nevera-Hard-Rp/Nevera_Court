@@ -28,7 +28,7 @@ Install/
 | `ox_inventory` **or** `qb-inventory` | Yes | `document_a4` item (`Config.Inventory.provider`) |
 | `ox_target` **or** `qb-target` | Recommended | Courthouse / archive / projector eye (F5 panel key works without it). `Config.Target.provider = 'auto'` |
 | Framework (ESX / QB / Qbox) | Yes | Auto bridge |
-| [`NEVERA Documents`](https://nevera-hard-rp.com/Nevera-Docs/#/docs/sudstvo/printeri) | Optional, **sold separately** (needs `ox_inventory` + `ox_target`) | Physical printers / extra print UI. Court already opens `document_a4` in its own viewer. |
+| [`NEVERA Documents`](https://nevera-hard-rp.com/Nevera-Docs/#/docs/sudstvo/printeri) | Optional, **sold separately** (works with `ox_inventory` or `qb-inventory` and `ox_target` or `qb-target`; on ESX it needs `ox_inventory`) | Physical printers / extra print UI. Court already opens `document_a4` in its own viewer. |
 | [`generic_texture_renderer_gfx`](https://forum.cfx.re/t/release-generic-dui-2d-3d-renderer/131208) | Only for the courtroom wall screen | Free tool by **thers**. Not included in this product. Without it the projector stays blank. |
 
 Court **does not** require `nevera_documents` to view printed forms.
